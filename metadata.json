@@ -1,0 +1,6 @@
+{
+  "name": "Agencia de Marketing Digital",
+  "description": "Landing page moderna y profesional para captar clientes interesados en Meta Ads, marketing orgánico y diseño web.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
